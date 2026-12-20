@@ -1,7 +1,6 @@
 package com.focusshield.app
 
 object Blocklist {
-    // Browser package -> address bar view id
     val browserUrlBars = mapOf(
         "com.android.chrome" to "com.android.chrome:id/url_bar",
         "org.mozilla.firefox" to "org.mozilla.firefox:id/mozac_browser_toolbar_url_view",
@@ -13,7 +12,6 @@ object Blocklist {
         "com.duckduckgo.mobile.android" to "com.duckduckgo.mobile.android:id/omnibarTextInput"
     )
 
-    // Yahan apni list badhao. Domains aur keywords dono.
     val domains = setOf(
         "pornhub.com", "xvideos.com", "xnxx.com", "xhamster.com", "redtube.com", "youporn.com"
     )
