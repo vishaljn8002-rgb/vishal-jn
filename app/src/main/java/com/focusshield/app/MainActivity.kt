@@ -31,6 +31,7 @@ class MainActivity : AppCompatActivity() {
         val on = Settings.Secure.getString(contentResolver, Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES)
             ?.contains(packageName) == true
         status.text = (if (on) "Shield: ON ✅" else "Shield: OFF ❌ (Accessibility me FocusShield ON karo)") +
-            "\n\nAb tak blocked: ${Stats.count(this)}"
+            "\n\nAb tak blocked: ${Stats.count(this)}" +
+            "\n\n--- Debug ---\n${Stats.debug(this)}"
     }
 }
